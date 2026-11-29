@@ -15,5 +15,4 @@ public:
 
 void set(string key, string value);
 string get(string key);
-
 };
