@@ -2,6 +2,14 @@ UnOrdered maps
 
 - pockets of data that belong together.
 - what comes first inside the brakets 
-is the key everything else is data
+is the key the second is the value
 -uses a hash table internally to organize the information
  
+
+ dependency injection 
+ - providing a class with the objects it needs
+  instead of having that class create those objects itself
+
+   intializer list -
+    initilaizzes the private refence member 
+    using the database object passed into the constructor

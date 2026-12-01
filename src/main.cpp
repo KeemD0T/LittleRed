@@ -2,12 +2,11 @@
 using namespace std;
 #include <iostream>
 
+int main()
+{
+    Database database;
 
-int main(){
-Database database;
-
-
- // Store a key-value pair
+    // Store a key-value pair
     database.set("username", "Hakeem");
 
     // Retrieve the value
@@ -17,6 +16,4 @@ Database database;
     database.remove("username");
 
     return 0;
-
-
 }
