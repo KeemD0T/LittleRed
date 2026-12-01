@@ -1,18 +1,21 @@
+#ifndef DATABASE_H
+#define DATABASE_H
 
-using namespace std;
 #include <string>
 #include <unordered_map>
 
-class Database {
+using namespace std;
+
+class Database
+{
 
 private:
-
-unordered_map<string, string> storage;
-
-
+    unordered_map<string, string> storage;
 
 public:
-
-void set(string key, string value);
-string get(string key);
+    bool remove(string key);
+    void set(string key, string value);
+    string get(string key);
 };
+
+#endif
