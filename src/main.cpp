@@ -1,19 +1,20 @@
 #include "Database.h"
+#include "CommandHandler.h"
 using namespace std;
 #include <iostream>
 
 int main()
 {
     Database database;
+    CommandHandler commandhandler(database);
 
-    // Store a key-value pair
-    database.set("username", "Hakeem");
+    commandhandler.executeCommand("SET introduction Hello my name is Hakeem");
+    commandhandler.executeCommand("GET introduction");
 
-    // Retrieve the value
-    cout << database.get("username") << endl;
+    commandhandler.executeCommand("DELETE introduction");
+    commandhandler.executeCommand("DELETE introduction");
 
-    // Delete the key
-    database.remove("username");
+    commandhandler.executeCommand("GET");
 
     return 0;
 }

@@ -25,22 +25,17 @@ void Database::set(string key, string value)
 
     storage[key] = value;
 }
-string Database::get(string key)
+optional<string> Database::get(string key)
 {
-    if (storage.find(key) == storage.end())
+    auto it = storage.find(key);
+    if (it ==  storage.end())
     {
-        cout << "Error: Data not found!" << endl;
-        return "";
+        
+        return nullopt;
     }
     else
     {
-        return storage[key];
+        return it->second;
     }
 }
-int main()
-{
 
-    Database database;
-    database.set("username", "Hakeem");
-    cout << database.get("username") << endl;
-}

@@ -13,3 +13,7 @@ is the key the second is the value
    intializer list -
     initilaizzes the private refence member 
     using the database object passed into the constructor
+
+    MSVC - code compiler
+    MSBuild - coordinates the build
+    Cmake- generates a build system

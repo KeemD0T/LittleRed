@@ -1,0 +1,19 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="18.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="D:\KeemsSoftware world\Mini Redis(LittleRed)\tests\test_database.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\KeemsSoftware world\Mini Redis(LittleRed)\src\database.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <CustomBuild Include="D:\KeemsSoftware world\Mini Redis(LittleRed)\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{93F92E2B-EEE6-3618-BF7B-7748A5E6F258}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

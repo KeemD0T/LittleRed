@@ -1,0 +1,10 @@
+^D:\KEEMSSOFTWARE WORLD\MINI REDIS(LITTLERED)\BUILD\CMAKEFILES\58C800DB69A6830DF61FAD980AC944DB\GENERATE.STAMP.RULE
+setlocal
+"D:\EECS 183\Visual studio application\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" "-SD:/KeemsSoftware world/Mini Redis(LittleRed)" "-BD:/KeemsSoftware world/Mini Redis(LittleRed)/build" --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file "D:/KeemsSoftware world/Mini Redis(LittleRed)/build/LittleRed.slnx"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
