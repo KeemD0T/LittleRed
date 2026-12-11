@@ -1,6 +1,8 @@
 #include "CommandHandler.h"
 #include <iostream>
 #include <sstream>
+#include <cctype>
+#include <algorithm>
 
 CommandHandler::CommandHandler(Database &db) : database(db) {}
 
@@ -10,22 +12,29 @@ void CommandHandler::executeCommand(string command)
     string s;
     string key;
     string value;
+    string extra;
     stringstream ss(command);
 
     ss >> s;
     ss >> key;
-    getline(ss, value);
-    
 
-    if (!value.empty() && value[0] == ' ')
+    for (char &c : s)
     {
-        value.erase(0, 1);
+        c = static_cast<char>(tolower(static_cast<unsigned char>(c)));
     }
 
-    if (s == "SET")
+    if (s == "set")
     {
+        getline(ss, value);
+        if (!value.empty() && value[0] == ' ')
+        {
+            value.erase(0, 1);
+        }
 
-        if (key.empty() || value.empty())
+        if (key.empty() || value.empty() ||
+            all_of(value.begin(), value.end(), [](unsigned char c)
+                   { return isspace(c); }))
+
         {
             cout << "Error: SET requires a key and value" << endl;
             return;
@@ -34,12 +43,17 @@ void CommandHandler::executeCommand(string command)
         database.set(key, value);
     }
 
-    else if (s == "GET")
+    else if (s == "get")
     {
-
-          if (key.empty())
+        if (ss >> extra)
         {
-            cout << "Error: GET requires a value" << endl;
+            cout << "Error: GET accepts only one key" << endl;
+            return;
+        }
+
+        if (key.empty())
+        {
+            cout << "Error: GET requires a key" << endl;
             return;
         }
 
@@ -56,8 +70,13 @@ void CommandHandler::executeCommand(string command)
             cout << "error there is no value" << endl;
         }
     }
-    else if (s == "DELETE")
+    else if (s == "delete")
     {
+        if (ss >> extra)
+        {
+            cout << "Error: DELETE accepts only one key" << endl;
+            return;
+        }
         if (key.empty())
         {
             cout << "Error: DELETE requires a key" << endl;

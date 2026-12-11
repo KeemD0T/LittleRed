@@ -1,4 +1,5 @@
 D:/KeemsSoftware world/Mini Redis(LittleRed)/build/CMakeFiles/LittleRed.dir
 D:/KeemsSoftware world/Mini Redis(LittleRed)/build/CMakeFiles/test_database.dir
+D:/KeemsSoftware world/Mini Redis(LittleRed)/build/CMakeFiles/test_command_handler.dir
 D:/KeemsSoftware world/Mini Redis(LittleRed)/build/CMakeFiles/ALL_BUILD.dir
 D:/KeemsSoftware world/Mini Redis(LittleRed)/build/CMakeFiles/ZERO_CHECK.dir

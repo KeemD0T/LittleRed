@@ -20,3 +20,13 @@ add_executable(test_database
 )
 
 target_include_directories(test_database PRIVATE src/include)
+
+add_executable(test_command_handler
+    tests/test_command_handler.cpp
+    src/CommandHandler.cpp
+    src/Database.cpp
+)
+
+target_include_directories(test_command_handler PRIVATE
+    ${CMAKE_SOURCE_DIR}/src/include
+)

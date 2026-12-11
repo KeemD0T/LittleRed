@@ -178,6 +178,10 @@ if %errorlevel% neq 0 goto :VCEnd</Command>
       <Project>{1172D86A-6065-3917-AA90-9F2D504F74EC}</Project>
       <Name>LittleRed</Name>
     </ProjectReference>
+    <ProjectReference Include="D:\KeemsSoftware world\Mini Redis(LittleRed)\build\test_command_handler.vcxproj">
+      <Project>{C4F5422D-86BF-3C88-8399-163F11B1ADD8}</Project>
+      <Name>test_command_handler</Name>
+    </ProjectReference>
     <ProjectReference Include="D:\KeemsSoftware world\Mini Redis(LittleRed)\build\test_database.vcxproj">
       <Project>{333DA3FB-EA95-310C-B7F2-7EC0C5C76FB6}</Project>
       <Name>test_database</Name>

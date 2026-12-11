@@ -10,6 +10,7 @@
 	<Project Path="ALL_BUILD.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="43fecaa8-825b-3298-abb7-8d56cb88d11a" DefaultStartup="true">
 		<BuildDependency Project="LittleRed.vcxproj"/>
 		<BuildDependency Project="ZERO_CHECK.vcxproj"/>
+		<BuildDependency Project="test_command_handler.vcxproj"/>
 		<BuildDependency Project="test_database.vcxproj"/>
 		<Build Solution="Debug|*" Project="false"/>
 		<Build Solution="Release|*" Project="false"/>
@@ -20,6 +21,9 @@
 		<BuildDependency Project="ZERO_CHECK.vcxproj"/>
 	</Project>
 	<Project Path="ZERO_CHECK.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="5c35c4ca-d8c7-374f-af2a-c14be86ab09b"/>
+	<Project Path="test_command_handler.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="c4f5422d-86bf-3c88-8399-163f11b1add8">
+		<BuildDependency Project="ZERO_CHECK.vcxproj"/>
+	</Project>
 	<Project Path="test_database.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="333da3fb-ea95-310c-b7f2-7ec0c5c76fb6">
 		<BuildDependency Project="ZERO_CHECK.vcxproj"/>
 	</Project>
