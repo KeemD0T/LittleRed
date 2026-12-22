@@ -16,6 +16,8 @@ public:
     bool remove(string key);
     void set(string key, string value);
     optional<string> get(string key);
+    void saveToFile(); 
+    void loadFromFile();
 };
 
 #endif

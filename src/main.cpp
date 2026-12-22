@@ -9,7 +9,9 @@ int main()
     string command;
     Database database;
     CommandHandler commandhandler(database);
+     database.loadFromFile();
     cout << "weclome to little Red" << endl;
+    
     while (true)
     {
 
@@ -27,6 +29,8 @@ int main()
         else
         {
             cout << "Goodbye!" << endl;
+            database.saveToFile();
+            
             break;
         }
     }

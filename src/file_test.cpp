@@ -13,6 +13,7 @@ ofstream File("database.txt");
 if (!File.is_open())
 {
     cout << "error file not open" << endl;
+    return 1;
 }
 File << "username Hakeem" << endl;
 
@@ -23,10 +24,10 @@ string line;
 
 ifstream File2("database.txt");
 
-if(File.is_open()){
+if(File2.is_open()){
 
 
-while (getline(File, line)){
+while (getline(File2, line)){
 
 
 

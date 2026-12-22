@@ -5,6 +5,8 @@ UnOrdered maps
 is the key the second is the value
 -uses a hash table internally to organize the information
  
+Inside a class member function, you can directly call another 
+member function of that same class by its name.
 
  dependency injection 
  - providing a class with the objects it needs
@@ -17,3 +19,47 @@ is the key the second is the value
     MSVC - code compiler
     MSBuild - coordinates the build
     Cmake- generates a build system
+
+    auto - allows the complier to automatically detemien a varibables type.
+
+    is_open() - checks whether a file opened successfully
+
+    savetoFile() - writes contesnts of the database to disk
+    loadFromFile() - Restores saved data from disk into memory
+
+TCP (Transmission Control Protocol)
+
+-TCP is a communication protocol that allows programs on 
+ different device, or on the same device, 
+ to exchange data reliably over a network
+
+ TCP terms 
+
+ -IP address
+    identities a device on a network
+ -Port 
+    identities a network serivce on a device
+ -client
+    program requesting a service
+    could be from another progam langauge
+ -Socket
+    communication endpoint
+ -Server
+    program proviceing a service
+ -TCP connection
+    Reliable communication channel
+ - Bind
+    associating a setver socket with a particular IP address and port 
+ -Listen
+    means the sever socket is waiting for incoming connection requests
+ - Accept 
+    means the server takes an incoming connecion request and establishes a 
+    communication endpoint for that client
+ - Send and receive
+    these are the operations used to exchange data through a socket
+
+TCP byte stream
+    if a client sends a command, we cannot assume 
+    one recieve operation will always return exactly one complete command
+    we need to design message boundaries    
+
