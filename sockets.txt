@@ -1,0 +1,68 @@
+C++ network programming: sockets(by Nicholas Day)
+
+winsock is an api that works with windows types
+
+Architecture
+
+    - The connection is always between two devices 
+    and each side uses its own IP and Port number
+    Usually one side is called the client and the other
+    side the server
+
+    -The server is continually waiting for incoming
+    connections. This is called listening which is 
+    always done on a certain IP and port number
+
+IP addresses
+
+ -both the server and client use an IP and 
+ port number
+
+ -The IP adress of both server and client is
+ configured during Network setup unless it is 
+ allocated dynamically
+
+ -a Machine may have more than one network interface
+ card (NIC), in which case it may have more than one
+ IP address
+
+ - When developing Network Programs the port
+ number of the server is usually specified within
+ the code, whereas the client port number is 
+ allocated by the O/S
+
+ -The loopback address 127.0.0.1 refers the current
+ machine. this can be used during the development
+ to test both client and server on a single machine
+ 
+Ports
+
+    - Port numbers(16 bit address) can be any
+    integer between 1 and 65.535
+
+    - ports 1..1023 are described as well know
+    ports and are reserved for specific applications
+
+    - it is recommended to choose a number over 1024
+    To be (almost) sure that your desired port isn't
+    already in use
+
+sockets
+
+ - a pipe between two computers on a network 
+ through which data flows
+
+ - almost all winsock funcstions operate on a socket
+ as it's your handle to the connection. both sides of 
+ the connection use a socket
+
+ - sockets are also two way, data can be both sent and
+ received on a socket
+
+ -there are two common types for a socket
+    streaming socket TCP
+    datagram socket UDP
+        - less reliable 
+        - less secure
+        - faster 
+listening socket will create a new socket  

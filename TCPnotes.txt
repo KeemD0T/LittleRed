@@ -1,0 +1,59 @@
+TCP (Transmission Control Protocol)
+
+-TCP is a communication protocol that allows programs on 
+ different device, or on the same device, 
+ to exchange data reliably over a network
+
+ TCP terms 
+
+ -IP address
+    identities a device on a network
+ -Port 
+    identities a network serivce on a device
+ -client
+    program requesting a service
+    could be from another progam langauge
+ -Socket
+    communication endpoint
+    sock is the progamming interface your application uses to 
+    communicate
+ -Server
+    program proviceing a service
+
+ -TCP connection
+    Reliable communication channel
+    -socket 
+      create a socket
+    - Bind
+        associating a setver socket with a particular IP address and port 
+    -Listen
+        means the sever socket is waiting for incoming connection requests
+    - Accept 
+         means the server takes an incoming connecion request and establishes a 
+         communication endpoint for that client
+    - Send and receive
+          these are the operations used to exchange data through a socket
+
+SYN: Client says, "I want to establish a connection."
+SYN-ACK: Server responds, "I received your request, and I'm ready."
+ACK: Client responds, "I received your response."
+
+
+TCP byte stream
+    if a client sends a command, we cannot assume 
+    one recieve operation will always return exactly one complete command
+    we need to design message boundaries  
+
+    TCP does not Understand commands like SET and GET it only transports bytes
+
+We are framing the message to identify where messages begin and end
+
+
+Winstock
+   Windows API that lets C++ progrmas 
+   communicate over a network
+
+   WSDATA - a structure that holds information 
+   about the Winsock implementation
+
+

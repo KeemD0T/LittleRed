@@ -10,7 +10,7 @@ int main()
     Database database;
     CommandHandler commandhandler(database);
      database.loadFromFile();
-    cout << "weclome to little Red" << endl;
+    cout << "Weclome to Xrax!" << endl;
     
     while (true)
     {

@@ -3,3 +3,17 @@
 *.exe
 *.pdb
 *.ilk
+*build/
+*build-*/# Compiled C++ files
+*.obj
+*.exe
+*.pdb
+*.ilk
+
+# CMake build directories
+build/
+build-*/
+
+# Runtime database files
+database.txt
+database.wal
