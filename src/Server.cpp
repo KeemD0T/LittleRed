@@ -8,6 +8,8 @@ Server::Server()
 void Server::start()
 {
 
+    // a structure that holds the network address information
+    SOCKADDR_IN serverAddress;
     WSADATA wsadata;
 
     int data;
